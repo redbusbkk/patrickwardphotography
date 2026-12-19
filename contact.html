@@ -61,9 +61,11 @@ img{max-width:100%}
 <div style="grid-column: 5 / span 7">
 <p style="margin: 0 0 56px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 300; font-size: 26px; line-height: 1.45">Currently based in Bangkok, feel free to contact me if interested in exhibitions, prints, publications, or commissions. Or if you just want to say hello and share your work!</p>
 <p id="thanks" hidden style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 300; font-style: italic; font-size: 30px">Thank you. I'll be in touch.</p>
-<form id="cf" name="contact" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="company" style="display: flex; flex-direction: column; gap: 40px">
-<input type="hidden" name="form-name" value="contact">
-<p hidden><label>Leave empty <input name="company"></label></p>
+<form id="cf" method="POST" action="https://formsubmit.co/patrick@patrickwardphotography.com" style="display: flex; flex-direction: column; gap: 40px">
+<input type="hidden" name="_subject" value="New message from patrickwardphotography.com">
+<input type="hidden" name="_next" value="https://patrickwardphotography.com/thanks.html">
+<input type="hidden" name="_template" value="table">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; letter-spacing: 0.22em; color: #8f8e8a">NAME<input class="f" type="text" name="name" required></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; letter-spacing: 0.22em; color: #8f8e8a">EMAIL<input class="f" type="email" name="email" required></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; letter-spacing: 0.22em; color: #8f8e8a">MESSAGE<textarea class="f" name="message" rows="5" required style="resize: vertical"></textarea></label>
@@ -74,11 +76,6 @@ img{max-width:100%}
 
 <p class="copy">© 2026 Patrick Ward. All rights reserved.</p>
 </div>
-<script>
-document.getElementById('cf').addEventListener('submit',function(e){e.preventDefault();var f=this,b=f.querySelector('button');b.disabled=true;
-fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
-.then(function(r){if(!r.ok)throw 0;f.hidden=true;document.getElementById('thanks').hidden=false})
-.catch(function(){b.disabled=false;alert('Sorry, the message did not send. Please try again.')});});
-</script>
+
 </body>
 </html>
