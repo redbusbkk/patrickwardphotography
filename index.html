@@ -26,6 +26,7 @@ a:hover .enter{letter-spacing:0.36em}
 </style>
 <style>
 html{-webkit-text-size-adjust:100%}
+a:hover .go{text-decoration:underline;text-underline-offset:4px}
 .copy{max-width:1360px;margin:0 auto;padding:0 48px 40px;font-size:12px;letter-spacing:.18em;opacity:.55}
 @media (max-width:760px){.copy{padding:0 20px 32px}}
 img{max-width:100%}
@@ -41,7 +42,8 @@ img{max-width:100%}
  .band{padding:72px 0!important}
  .bar{left:20px!important;right:20px!important;bottom:28px!important}
  .enter{font-size:min(21px,5.4vw)!important;letter-spacing:.14em!important;white-space:nowrap}
- .bar{gap:6px!important;flex-direction:column;align-items:flex-start!important;position:static!important;margin:28px 20px 0;padding-top:16px!important}
+ .shade{display:none}
+ .bar{gap:6px!important;flex-direction:column;align-items:flex-start!important;position:relative!important;left:auto!important;right:auto!important;bottom:auto!important;margin:28px 20px 0;padding-top:16px!important}
  .heroWrap{display:flex!important;flex-direction:column;justify-content:center;min-height:0!important}
  .hero{position:static!important;height:auto!important;object-fit:contain!important}
  nav{gap:24px!important}
@@ -49,9 +51,11 @@ img{max-width:100%}
 </style>
 </head>
 <body>
-<a href="galleries.html" aria-label="Enter Patrick Ward Photography" style="display:block;color:inherit;cursor:pointer"><div class="heroWrap" style="position: relative; width: 100%; height: 100vh; height: 100svh; min-height: 480px; overflow: hidden; background: #0e0e0e; font-family: 'EB Garamond', Georgia, serif">
+<a href="galleries.html" style="display:block;color:inherit;cursor:pointer"><div class="heroWrap" style="position: relative; width: 100%; height: 100vh; height: 100svh; min-height: 480px; overflow: hidden; background: #0e0e0e; font-family: 'EB Garamond', Georgia, serif">
 <img class="hero" alt="Silhouetted figures among hanging strands of lights, black and white" style="position: absolute; inset: 0; display: block; width: 100%; min-width: 0; height: 100%; min-height: 0; object-fit: cover" src="images/ad37bc5b.webp" srcset="images/ad37bc5b-1000.webp 1000w, images/ad37bc5b-1600.webp 1600w, images/ad37bc5b.webp 2712w" sizes="100vw">
+<div class="shade" aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 260px; background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.35) 55%, rgba(0,0,0,0) 100%); pointer-events: none"></div>
 <div class="bar" style="position: absolute; left: 48px; right: 48px; bottom: 44px; display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; align-items: center; border-top: 1px solid rgba(233,232,228,0.35); padding-top: 20px">
+<span class="go" style="position: absolute; right: 0; bottom: calc(100% + 14px); font-size: 13px; letter-spacing: 0.22em; color: #e9e8e4">ENTER</span>
 <span class="enter" style="display: flex; align-items: center; gap: 14px; font-variant-caps: all-small-caps; font-size: 28px; letter-spacing: 0.3em; color: #e9e8e4">Patrick Ward Photography</span>
 <span style="font-size: 13px; letter-spacing: 0.22em; color: #c9c8c3">BANGKOK</span>
 </div>
